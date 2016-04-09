@@ -1,3 +1,5 @@
-### ResHdl class manual
+# ResHdl class manual
 
-# Example usage:
+### Example usage:
+
+    ResHdl<GFXMesh> mesh = ResHdl<GFXMesh>::Create();
