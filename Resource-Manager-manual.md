@@ -1,0 +1,2 @@
+# Resource class manual
+
